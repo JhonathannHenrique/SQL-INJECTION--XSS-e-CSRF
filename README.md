@@ -70,6 +70,15 @@ Navegadores atuais tratam cookies sem o atributo `SameSite` como `Lax`, o que po
 
 Outros pontos que uma versão de produção precisaria tratar: segredo da sessão lido de variável de ambiente, cookie com `secure: true` atrás de HTTPS e senhas nunca guardadas em texto puro.
 
+## Acesso de teste
+
+Usuários fictícios da PoC (definidos em `Seguro/server.js`):
+
+| Usuário | Senha |
+| --- | --- |
+| `admin` | `123` |
+| `user` | `userpass` |
+
 ## Rotas
 
 | Método | Rota | Autenticação | O que faz |
